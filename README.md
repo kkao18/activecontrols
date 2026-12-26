@@ -1,13 +1,24 @@
-# Princeton Rocketry – Active Controls (Thrust Vector Control)
+# Princeton Rocketry – Active Controls
 
 ## Overview
-This project follows my work in the **Princeton Rocketry Club’s Active Controls subteam**, where we design, build, and test a thrust vector control (TVC) system for high-power model rockets. The TVC allows the rocket to dynamically adjust its thrust direction during flight, improving stability and control.
+This repo follows my work in the **Princeton Rocketry Club's Active Controls subteam**, where we design, build and test systems that steer high-power model rockets in flight.
 
-*The CAD files for each of the three components I designed can be found in the [/CAD folder](CAD/) in the forms of .3mf files as well as interactive .stl files.*
+| Project | Status | Files |
+|---|---|---|
+| **[Zephyr roll control](zephyr-roll-control/)**: printed middle section with three servo-driven fins | Design in progress | [Folder](zephyr-roll-control/) |
+| **Black powder piston parachute ejection** | Ground tested | [CAD](CAD/), [upper drawing](drawings/upper_bulkhead_drawing.pdf), [lower drawing](drawings/lower_bulkhead_drawing.pdf) |
+| **Thrust vector control (TVC) motor mount** | Bench validated | [CAD](CAD/), [drawing](drawings/motor_mount_drawing.pdf) |
+
+*CAD files are .stl, which GitHub shows as interactive 3D models. The older parts also have .3mf files.*
+
+## Current Project: Zephyr Roll Control
+[![Middle section with control fins](zephyr-roll-control/images/middle_section.png)](zephyr-roll-control/)
+
+A 3D-printed middle section for a 4-inch Zephyr rocket, with three fins that turn to control roll. It is modeled in CAD but not yet printed or tested. [Read more](zephyr-roll-control/).
 
 ## My Role
-- **Team Lead (Jun 2025 – Present):**  
-  - This year, I am in charge of organizing testing, an initial launch at the beginning of the year, refinement of our design, and a second launch of the TVC system at the end of the year.
+- **Team Lead (Jun 2025 – Present), currently co-leading with Samuel Chen:**  
+  - I help organize design, testing and launch planning. Our current focus is the [Zephyr roll control](zephyr-roll-control/) section, while static-fire and flight testing wait on university approval.
   - I am implementing a structured cycle of goal-setting, planning, execution, and review to grow both the team and individuals.  
   - By personalizing each member's role to their strengths and goals, I aim to maximize both productivity and individual growth.
   - Taking on the lead role means getting out of my comfort zone and becoming comfortable with PCB design, control systems, and more, which I have been doing over the summer and plan to continue to do.
@@ -19,13 +30,15 @@ This project follows my work in the **Princeton Rocketry Club’s Active Control
   - Coming into the year with ZERO rocketry and CAD experience (other than 3d printing a small American flag), I had to learn quickly by throwing myself into the deep end, from the basics of what exactly was in a rocket to designing the components that made up one.
 
 ## Technical Highlights
-- **CAD & Design Tools:** SolidWorks, Fusion360, KiCad
+- **CAD & Design Tools:** SolidWorks, Fusion360, KiCad, OpenRocket
 - **Fabrication:** 3D printing, heat-set inserts, precision assembly  
 - **Integration:** Work with electronics and software for real-time control  
 - **Testing:** Black powder testing of parachute ejection system, TVC response testing
 
 ## Future Work and Goals
-- Successfully complete first-semester launch with the thrust vector control (TVC) system  
+- Print, bench test and, once testing is approved, fly the Zephyr roll control section  
+- Move from roll control to full steering with fins further forward  
+- Launch with the thrust vector control (TVC) system  
 - Enhance control algorithms and improve system robustness through iterative testing and new component integration  
 - Implement pre-programmed flight paths for controlled maneuvers (while staying ITAR-compliant)  
 - Explore scaling designs to larger rocket platforms  
