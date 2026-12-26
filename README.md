@@ -21,7 +21,7 @@ A 3D-printed middle section for a 4-inch Zephyr rocket, with three fins that tur
   - I help organize design, testing and launch planning. Our current focus is the [Zephyr roll control](zephyr-roll-control/) section, while static-fire and flight testing wait on university approval.
   - I am implementing a structured cycle of goal-setting, planning, execution, and review to grow both the team and individuals.  
   - By personalizing each member's role to their strengths and goals, I aim to maximize both productivity and individual growth.
-  - Taking on the lead role means getting out of my comfort zone and becoming comfortable with PCB design, control systems, and more, which I have been doing over the summer and plan to continue to do.
+  - Taking on the lead role means getting out of my comfort zone and becoming comfortable with electronics, control systems, and more.
 
 - **Mechanical Team Member (Aug 2024 – May 2025):**  
   - Modeling the Thrust Vector Control motor mount in Fusion 360 using previous iterations as references, I was able to cut down its footprint by around 20% while maintaining the desired ranges of motion.
