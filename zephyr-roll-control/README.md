@@ -56,4 +56,4 @@ OpenRocket does not model the control fins' wake on the main fins, so it oversta
 - [ ] Ground test the resized ejection system
 - [ ] Fly, once the university approves testing
 
-*CAD and sizing calculations were done with help from Claude, an AI assistant.*
+*CAD and sizing calculations were done with help from Claude.*
