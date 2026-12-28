@@ -4,13 +4,13 @@
 
 A 3D-printed middle section with three servo-driven fins, designed to control the roll of a 4-inch Zephyr high-power rocket kit. It is a step toward steering the rocket in pitch and yaw with fins further forward.
 
-![Middle section with control fins](images/middle_section.png)
+![Middle section with control fins, 100mm](images/middle_section_100mm.png)
 
 ## How it works
 - **Middle section:** one 264 mm printed piece that joins the forward and aft body tubes. It is held with screws instead of epoxy, so it can come apart for access.
-- **Control fins:** three 80 x 50 mm fins, staggered between the kit's three main fins, turning up to 10° each way. One small screw holds each fin to its shaft, so fins can be swapped without opening the rocket.
+- **Control fins:** three 100 x 50 mm fins (or 80 x 50 mm alternatives), staggered between the kit's three main fins, turning up to 10° each way. One small screw holds each fin to its shaft, so fins can be swapped without opening the rocket.
 - **Fin drive:** each servo sits beside its fin shaft and turns it through a short pushrod and lever. Two bearings support each 6 mm shaft, so the servo doesn't carry the side load from the air.
-- **Electronics holder:** a snap-in frame inside the aft end for the flight computer, battery and ejection switching boards.
+- **Electronics holder:** a snap-in frame inside the aft end for the flight computer, battery and ejection switching MOSFETs.
 - **Piston ejection bulkheads:** the [earlier parachute ejection design](../README.md#media), resized for the Zephyr's wider tube. The earlier version was ground tested. This size has not been.
 
 | Fin drive | Electronics holder | Lower ejection bulkhead |
@@ -25,13 +25,13 @@ A simplified model at 200 m/s and 10° of fin angle gave:
 | Fin (span x chord) | Roll torque left after the main fins push back |
 |---|---|
 | 50 x 50 mm | about 9% |
-| **80 x 50 mm (chosen)** | about 36% |
-| 100 x 50 mm (option) | about 49% |
+| 80 x 50 mm | about 36% |
+| 100 x 50 mm | about 49% |
 
 The shafts, bearings and mounts are sized for the 100 mm fin in case more roll authority is needed. The model ignores stall and the slower air near the body, so the result still needs CFD or a wind tunnel test.
 
 ## Simulation
-[`simulation/zephyr_control_fins.ork`](simulation/zephyr_control_fins.ork) opens in OpenRocket 24.12. With an I357T motor and no nose weight, it predicts about 0.72 calibers of stability and a peak of about 500 m. About 200 g of nose weight is planned to bring stability above 1 caliber. Many part masses are still estimates.
+[`Zephyr_control_fins.ork`](Zephyr_control_fins.ork) opens in OpenRocket 24.12. With an I357T motor and no nose weight, it predicts about 0.63 calibers of stability (0.72 with 80mm fins) and a peak of about 500 m. About 200 g of nose weight is planned to bring stability above 1 caliber. Many part masses are still estimates.
 
 OpenRocket does not model the control fins' wake on the main fins, so it overstates roll by roughly five times.
 
@@ -52,7 +52,6 @@ OpenRocket does not model the control fins' wake on the main fins, so it oversta
 - [ ] Test print the fin drive frame, one fin and one lever to check fit
 - [ ] Measure servo current and bench test the fin drive
 - [ ] Check the strength of the printed coupler ends
-- [ ] Check roll reversal with CFD or a wind tunnel
 - [ ] Ground test the resized ejection system
 - [ ] Fly, once the university approves testing
 
