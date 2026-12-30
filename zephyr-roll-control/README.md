@@ -28,7 +28,7 @@ A simplified model at 200 m/s and 10° of fin angle gave:
 | 80 x 50 mm | about 36% |
 | 100 x 50 mm | about 49% |
 
-The shafts, bearings and mounts are sized for the 100 mm fin in case more roll authority is needed. The model ignores stall and the slower air near the body, so the result still needs CFD or a wind tunnel test.
+The model ignores stall and the slower air near the body.
 
 ## Simulation
 [`Zephyr_control_fins.ork`](Zephyr_control_fins.ork) opens in OpenRocket 24.12. With an I357T motor and no nose weight, it predicts about 0.63 calibers of stability (0.72 with 80mm fins) and a peak of about 500 m. About 200 g of nose weight is planned to bring stability above 1 caliber. Many part masses are still estimates.
